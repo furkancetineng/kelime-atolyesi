@@ -1,7 +1,7 @@
 // Kelime Atölyesi service worker: uygulama dosyalarını önbelleğe alır, internet olmadan da açılır.
 // Yapay zeka istekleri (başka alan adları) asla önbelleğe alınmaz.
-const CACHE = 'kelime-atolyesi-v4';
-const CORE = ['./', './index.html', './theme.js', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
+const CACHE = 'kelime-atolyesi-v5';
+const CORE = ['./', './index.html', './theme.js', './manifest.webmanifest', './favicon-64.png', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));
