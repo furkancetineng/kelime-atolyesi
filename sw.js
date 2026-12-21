@@ -1,10 +1,11 @@
 // Kelime Atölyesi service worker: uygulama dosyalarını önbelleğe alır, internet olmadan da açılır.
 // Yapay zeka istekleri (başka alan adları) asla önbelleğe alınmaz.
-const CACHE = 'kelime-atolyesi-v5';
+const CACHE = 'kelime-atolyesi-v9';
 const CORE = ['./', './index.html', './theme.js', './manifest.webmanifest', './favicon-64.png', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));
+  // cache: 'reload' → tarayıcının HTTP önbelleğindeki eski kopyalar değil, sunucudaki güncel dosyalar alınır.
+  event.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (event) => {
@@ -25,7 +26,7 @@ self.addEventListener('fetch', (event) => {
   // Sayfa istekleri: önce ağ (güncel sürüm), olmazsa önbellek
   if (req.mode === 'navigate') {
     event.respondWith(
-      fetch(req)
+      fetch(req, { cache: 'no-store' })
         .then((res) => {
           const copy = res.clone();
           caches.open(CACHE).then((c) => c.put('./index.html', copy));
