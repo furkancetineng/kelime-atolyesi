@@ -1,0 +1,1757 @@
+{
+  "name": "Başlangıç Destesi (50 kelime, A2–B1)",
+  "schema": "kelime-atolyesi/word-deck@1",
+  "note": "Zorunlu alan: word. Diğer alanlar isteğe bağlı. status ve srs verilmezse kelime \"new\" olarak eklenir.",
+  "words": [
+    {
+      "id": "w001",
+      "word": "achieve",
+      "cefr": "B1",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "başarmak, (bir hedefe) ulaşmak",
+      "wordFamily": [
+        {
+          "word": "achievement",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "başarı"
+        },
+        {
+          "word": "achievable",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "ulaşılabilir, başarılabilir"
+        }
+      ],
+      "examples": [
+        {
+          "en": "She worked hard and achieved her goal of running a marathon.",
+          "tr": "Çok çalıştı ve maraton koşma hedefine ulaştı."
+        },
+        {
+          "en": "You can achieve a lot if you study a little every day.",
+          "tr": "Her gün biraz çalışırsan çok şey başarabilirsin."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w002",
+      "word": "advice",
+      "cefr": "A2",
+      "partOfSpeech": "noun",
+      "turkishMeaning": "tavsiye, öğüt (sayılamaz)",
+      "wordFamily": [
+        {
+          "word": "advise",
+          "partOfSpeech": "verb",
+          "turkishMeaning": "tavsiye etmek, öğüt vermek"
+        },
+        {
+          "word": "adviser",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "danışman"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can I ask you for some advice about my CV?",
+          "tr": "Özgeçmişim hakkında senden biraz tavsiye isteyebilir miyim?"
+        },
+        {
+          "en": "My teacher gave me good advice: read every day.",
+          "tr": "Öğretmenim bana iyi bir tavsiye verdi: her gün oku."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w003",
+      "word": "afford",
+      "cefr": "B1",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "(parasını) karşılayabilmek, -e gücü yetmek",
+      "wordFamily": [
+        {
+          "word": "affordable",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "uygun fiyatlı, alınabilir"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We can't afford a new car this year.",
+          "tr": "Bu yıl yeni bir arabaya gücümüz yetmez."
+        },
+        {
+          "en": "Students often look for affordable flats near the campus.",
+          "tr": "Öğrenciler genellikle kampüse yakın uygun fiyatlı daireler arar."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w004",
+      "word": "agree",
+      "cefr": "A2",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "katılmak, aynı fikirde olmak; kabul etmek",
+      "wordFamily": [
+        {
+          "word": "agreement",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "anlaşma, mutabakat"
+        },
+        {
+          "word": "disagree",
+          "partOfSpeech": "verb",
+          "turkishMeaning": "katılmamak, aynı fikirde olmamak"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I agree with you, the second plan is better.",
+          "tr": "Sana katılıyorum, ikinci plan daha iyi."
+        },
+        {
+          "en": "They agreed to meet again next week.",
+          "tr": "Gelecek hafta tekrar buluşmayı kabul ettiler."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w005",
+      "word": "allow",
+      "cefr": "A2",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "izin vermek, müsaade etmek",
+      "wordFamily": [
+        {
+          "word": "allowed",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "izin verilen, serbest"
+        },
+        {
+          "word": "allowance",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "harçlık, ödenek"
+        }
+      ],
+      "examples": [
+        {
+          "en": "My parents allowed me to stay out until midnight.",
+          "tr": "Ailem gece yarısına kadar dışarıda kalmama izin verdi."
+        },
+        {
+          "en": "Phones are not allowed in the exam room.",
+          "tr": "Sınav salonunda telefona izin verilmiyor."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w006",
+      "word": "appointment",
+      "cefr": "B1",
+      "partOfSpeech": "noun",
+      "turkishMeaning": "randevu",
+      "wordFamily": [
+        {
+          "word": "appoint",
+          "partOfSpeech": "verb",
+          "turkishMeaning": "atamak, tayin etmek"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I have a dentist appointment at ten tomorrow.",
+          "tr": "Yarın saat onda diş hekimi randevum var."
+        },
+        {
+          "en": "You need to make an appointment before you visit the office.",
+          "tr": "Ofise gitmeden önce randevu alman gerekiyor."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w007",
+      "word": "arrive",
+      "cefr": "A2",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "varmak, gelmek, ulaşmak",
+      "wordFamily": [
+        {
+          "word": "arrival",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "varış, geliş"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our train arrived in Ankara twenty minutes late.",
+          "tr": "Trenimiz Ankara’ya yirmi dakika geç vardı."
+        },
+        {
+          "en": "Please call me when you arrive at the hotel.",
+          "tr": "Lütfen otele vardığında beni ara."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w008",
+      "word": "avoid",
+      "cefr": "B1",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "kaçınmak, uzak durmak",
+      "wordFamily": [
+        {
+          "word": "avoidable",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "önlenebilir, kaçınılabilir"
+        },
+        {
+          "word": "unavoidable",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "kaçınılmaz"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I leave home early to avoid the traffic.",
+          "tr": "Trafikten kaçınmak için evden erken çıkıyorum."
+        },
+        {
+          "en": "Try to avoid eating too much sugar.",
+          "tr": "Çok fazla şeker yemekten kaçınmaya çalış."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w009",
+      "word": "borrow",
+      "cefr": "A2",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "ödünç almak, borç almak",
+      "wordFamily": [
+        {
+          "word": "borrower",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "borç alan kişi"
+        },
+        {
+          "word": "lend",
+          "partOfSpeech": "verb",
+          "turkishMeaning": "ödünç vermek (zıt anlam)"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can I borrow your charger for an hour?",
+          "tr": "Şarj aletini bir saatliğine ödünç alabilir miyim?"
+        },
+        {
+          "en": "He borrowed some money from his brother.",
+          "tr": "Kardeşinden biraz borç para aldı."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w010",
+      "word": "careful",
+      "cefr": "A2",
+      "partOfSpeech": "adjective",
+      "turkishMeaning": "dikkatli, özenli",
+      "wordFamily": [
+        {
+          "word": "carefully",
+          "partOfSpeech": "adverb",
+          "turkishMeaning": "dikkatlice"
+        },
+        {
+          "word": "care",
+          "partOfSpeech": "noun/verb",
+          "turkishMeaning": "özen; önemsemek"
+        },
+        {
+          "word": "careless",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "dikkatsiz"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Be careful, the floor is wet.",
+          "tr": "Dikkatli ol, yer ıslak."
+        },
+        {
+          "en": "She read the contract carefully before she signed it.",
+          "tr": "Sözleşmeyi imzalamadan önce dikkatlice okudu."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w011",
+      "word": "choose",
+      "cefr": "A2",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "seçmek",
+      "wordFamily": [
+        {
+          "word": "choice",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "seçim, tercih"
+        }
+      ],
+      "examples": [
+        {
+          "en": "It was hard to choose between the two jobs.",
+          "tr": "İki iş arasında seçim yapmak zordu."
+        },
+        {
+          "en": "You can choose any seat you like.",
+          "tr": "İstediğin herhangi bir koltuğu seçebilirsin."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w012",
+      "word": "compare",
+      "cefr": "A2",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "karşılaştırmak",
+      "wordFamily": [
+        {
+          "word": "comparison",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "karşılaştırma"
+        },
+        {
+          "word": "comparative",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "karşılaştırmalı"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I always compare prices before I buy something online.",
+          "tr": "İnternetten bir şey almadan önce her zaman fiyatları karşılaştırırım."
+        },
+        {
+          "en": "Don't compare yourself to other people.",
+          "tr": "Kendini başkalarıyla karşılaştırma."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w013",
+      "word": "complain",
+      "cefr": "B1",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "şikâyet etmek, yakınmak",
+      "wordFamily": [
+        {
+          "word": "complaint",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "şikâyet"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our neighbors complained about the noise.",
+          "tr": "Komşularımız gürültüden şikâyet etti."
+        },
+        {
+          "en": "He never complains, even when he is tired.",
+          "tr": "Yorgun olsa bile asla yakınmaz."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w014",
+      "word": "decide",
+      "cefr": "A2",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "karar vermek",
+      "wordFamily": [
+        {
+          "word": "decision",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "karar"
+        },
+        {
+          "word": "decisive",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "kararlı, belirleyici"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We decided to stay at home because of the rain.",
+          "tr": "Yağmur yüzünden evde kalmaya karar verdik."
+        },
+        {
+          "en": "I can't decide what to cook tonight.",
+          "tr": "Bu akşam ne pişireceğime karar veremiyorum."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w015",
+      "word": "describe",
+      "cefr": "A2",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "tarif etmek, betimlemek, anlatmak",
+      "wordFamily": [
+        {
+          "word": "description",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "tarif, betimleme, açıklama"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can you describe the man you saw?",
+          "tr": "Gördüğün adamı tarif edebilir misin?"
+        },
+        {
+          "en": "She described her new job as busy but interesting.",
+          "tr": "Yeni işini yoğun ama ilginç olarak anlattı."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w016",
+      "word": "develop",
+      "cefr": "A2",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "geliştirmek; gelişmek",
+      "wordFamily": [
+        {
+          "word": "development",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "gelişme, geliştirme"
+        },
+        {
+          "word": "developer",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "geliştirici"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The company is developing a new mobile app.",
+          "tr": "Şirket yeni bir mobil uygulama geliştiriyor."
+        },
+        {
+          "en": "Reading helps you develop your vocabulary.",
+          "tr": "Okumak kelime dağarcığını geliştirmene yardım eder."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w017",
+      "word": "difference",
+      "cefr": "A2",
+      "partOfSpeech": "noun",
+      "turkishMeaning": "fark, ayrım",
+      "wordFamily": [
+        {
+          "word": "different",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "farklı"
+        },
+        {
+          "word": "differ",
+          "partOfSpeech": "verb",
+          "turkishMeaning": "farklı olmak"
+        },
+        {
+          "word": "differently",
+          "partOfSpeech": "adverb",
+          "turkishMeaning": "farklı şekilde"
+        }
+      ],
+      "examples": [
+        {
+          "en": "What's the difference between these two phones?",
+          "tr": "Bu iki telefon arasındaki fark nedir?"
+        },
+        {
+          "en": "A good night’s sleep makes a big difference.",
+          "tr": "İyi bir gece uykusu büyük fark yaratır."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w018",
+      "word": "earn",
+      "cefr": "B1",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "(para) kazanmak; hak etmek",
+      "wordFamily": [
+        {
+          "word": "earnings",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "kazanç, gelir"
+        }
+      ],
+      "examples": [
+        {
+          "en": "He earns extra money by teaching math on the weekend.",
+          "tr": "Hafta sonları matematik dersi vererek ek para kazanıyor."
+        },
+        {
+          "en": "She earned the respect of her team.",
+          "tr": "Ekibinin saygısını kazandı."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w019",
+      "word": "effort",
+      "cefr": "B1",
+      "partOfSpeech": "noun",
+      "turkishMeaning": "çaba, emek, gayret",
+      "wordFamily": [
+        {
+          "word": "effortless",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "zahmetsiz"
+        },
+        {
+          "word": "effortlessly",
+          "partOfSpeech": "adverb",
+          "turkishMeaning": "zahmetsizce"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Learning a language takes time and effort.",
+          "tr": "Bir dil öğrenmek zaman ve çaba ister."
+        },
+        {
+          "en": "Thanks for making the effort to come.",
+          "tr": "Gelmek için zahmet ettiğin için teşekkürler."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w020",
+      "word": "environment",
+      "cefr": "B1",
+      "partOfSpeech": "noun",
+      "turkishMeaning": "çevre; ortam",
+      "wordFamily": [
+        {
+          "word": "environmental",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "çevresel, çevreyle ilgili"
+        },
+        {
+          "word": "environmentally",
+          "partOfSpeech": "adverb",
+          "turkishMeaning": "çevre açısından"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We should protect the environment for future generations.",
+          "tr": "Gelecek nesiller için çevreyi korumalıyız."
+        },
+        {
+          "en": "I work better in a quiet environment.",
+          "tr": "Sessiz bir ortamda daha iyi çalışırım."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w021",
+      "word": "expect",
+      "cefr": "B1",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "beklemek, ummak",
+      "wordFamily": [
+        {
+          "word": "expectation",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "beklenti"
+        },
+        {
+          "word": "unexpected",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "beklenmedik"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I expect the package to arrive on Friday.",
+          "tr": "Paketin cuma günü gelmesini bekliyorum."
+        },
+        {
+          "en": "The exam was easier than I expected.",
+          "tr": "Sınav beklediğimden daha kolaydı."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w022",
+      "word": "experience",
+      "cefr": "A2",
+      "partOfSpeech": "noun",
+      "turkishMeaning": "deneyim, tecrübe; yaşantı",
+      "wordFamily": [
+        {
+          "word": "experience",
+          "partOfSpeech": "verb",
+          "turkishMeaning": "yaşamak, deneyimlemek"
+        },
+        {
+          "word": "experienced",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "deneyimli, tecrübeli"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Do you have any experience with customer service?",
+          "tr": "Müşteri hizmetlerinde herhangi bir deneyimin var mı?"
+        },
+        {
+          "en": "Living abroad was an amazing experience.",
+          "tr": "Yurt dışında yaşamak harika bir deneyimdi."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w023",
+      "word": "explain",
+      "cefr": "A2",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "açıklamak, izah etmek",
+      "wordFamily": [
+        {
+          "word": "explanation",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "açıklama"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Could you explain this rule again, please?",
+          "tr": "Bu kuralı lütfen tekrar açıklar mısın?"
+        },
+        {
+          "en": "He explained why he was late.",
+          "tr": "Neden geç kaldığını açıkladı."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w024",
+      "word": "forget",
+      "cefr": "A2",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "unutmak",
+      "wordFamily": [
+        {
+          "word": "forgetful",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "unutkan"
+        },
+        {
+          "word": "unforgettable",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "unutulmaz"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Don't forget to take your keys.",
+          "tr": "Anahtarlarını almayı unutma."
+        },
+        {
+          "en": "I forgot her name as soon as she said it.",
+          "tr": "Adını söyler söylemez unuttum."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w025",
+      "word": "improve",
+      "cefr": "A2",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "geliştirmek, iyileştirmek; gelişmek",
+      "wordFamily": [
+        {
+          "word": "improvement",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "gelişme, iyileşme"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I want to improve my English before I graduate.",
+          "tr": "Mezun olmadan önce İngilizcemi geliştirmek istiyorum."
+        },
+        {
+          "en": "The weather improved in the afternoon.",
+          "tr": "Öğleden sonra hava düzeldi."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w026",
+      "word": "include",
+      "cefr": "A2",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "içermek, kapsamak, dahil etmek",
+      "wordFamily": [
+        {
+          "word": "including",
+          "partOfSpeech": "preposition",
+          "turkishMeaning": "dahil, ... de dahil olmak üzere"
+        },
+        {
+          "word": "inclusive",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "kapsayıcı, dahil"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Does the price include breakfast?",
+          "tr": "Fiyata kahvaltı dahil mi?"
+        },
+        {
+          "en": "Ten people came, including my old teacher.",
+          "tr": "Eski öğretmenim de dahil on kişi geldi."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w027",
+      "word": "increase",
+      "cefr": "B1",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "artmak; artırmak",
+      "wordFamily": [
+        {
+          "word": "increase",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "artış"
+        },
+        {
+          "word": "increasingly",
+          "partOfSpeech": "adverb",
+          "turkishMeaning": "giderek, gitgide"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Rent prices increased a lot this year.",
+          "tr": "Kira fiyatları bu yıl çok arttı."
+        },
+        {
+          "en": "Regular exercise can increase your energy.",
+          "tr": "Düzenli egzersiz enerjini artırabilir."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w028",
+      "word": "invite",
+      "cefr": "A2",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "davet etmek, çağırmak",
+      "wordFamily": [
+        {
+          "word": "invitation",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "davet, davetiye"
+        }
+      ],
+      "examples": [
+        {
+          "en": "They invited us to their wedding in June.",
+          "tr": "Bizi haziranda düğünlerine davet ettiler."
+        },
+        {
+          "en": "Thanks for inviting me, I'd love to come.",
+          "tr": "Davet ettiğin için teşekkürler, gelmeyi çok isterim."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w029",
+      "word": "opportunity",
+      "cefr": "B1",
+      "partOfSpeech": "noun",
+      "turkishMeaning": "fırsat, imkân",
+      "wordFamily": [
+        {
+          "word": "opportunities",
+          "partOfSpeech": "noun (plural)",
+          "turkishMeaning": "fırsatlar"
+        }
+      ],
+      "examples": [
+        {
+          "en": "This internship is a great opportunity to learn.",
+          "tr": "Bu staj öğrenmek için harika bir fırsat."
+        },
+        {
+          "en": "I use every opportunity to speak English.",
+          "tr": "İngilizce konuşmak için her fırsatı değerlendiriyorum."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w030",
+      "word": "knowledge",
+      "cefr": "B1",
+      "partOfSpeech": "noun",
+      "turkishMeaning": "bilgi, birikim (sayılamaz)",
+      "wordFamily": [
+        {
+          "word": "know",
+          "partOfSpeech": "verb",
+          "turkishMeaning": "bilmek"
+        },
+        {
+          "word": "knowledgeable",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "bilgili"
+        }
+      ],
+      "examples": [
+        {
+          "en": "She has a deep knowledge of history.",
+          "tr": "Tarih konusunda derin bir bilgisi var."
+        },
+        {
+          "en": "Good technical knowledge is important for engineers.",
+          "tr": "Mühendisler için iyi teknik bilgi önemlidir."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w031",
+      "word": "manage",
+      "cefr": "B1",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "yönetmek; (zor bir şeyi) başarmak, becermek",
+      "wordFamily": [
+        {
+          "word": "management",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "yönetim"
+        },
+        {
+          "word": "manager",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "müdür, yönetici"
+        }
+      ],
+      "examples": [
+        {
+          "en": "She manages a team of eight people.",
+          "tr": "Sekiz kişilik bir ekibi yönetiyor."
+        },
+        {
+          "en": "We managed to finish the project on time.",
+          "tr": "Projeyi zamanında bitirmeyi başardık."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w032",
+      "word": "mistake",
+      "cefr": "A2",
+      "partOfSpeech": "noun",
+      "turkishMeaning": "hata, yanlış",
+      "wordFamily": [
+        {
+          "word": "mistaken",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "yanılmış, hatalı"
+        },
+        {
+          "word": "mistakenly",
+          "partOfSpeech": "adverb",
+          "turkishMeaning": "yanlışlıkla"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Everyone makes mistakes when they learn something new.",
+          "tr": "Herkes yeni bir şey öğrenirken hata yapar."
+        },
+        {
+          "en": "I took your umbrella by mistake, sorry.",
+          "tr": "Yanlışlıkla senin şemsiyeni aldım, kusura bakma."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w033",
+      "word": "opinion",
+      "cefr": "A2",
+      "partOfSpeech": "noun",
+      "turkishMeaning": "fikir, görüş, kanaat",
+      "wordFamily": [
+        {
+          "word": "opinionated",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "fikirlerinde inatçı, dayatmacı"
+        }
+      ],
+      "examples": [
+        {
+          "en": "In my opinion, the film was too long.",
+          "tr": "Bence film çok uzundu."
+        },
+        {
+          "en": "I'd like to hear your opinion before I decide.",
+          "tr": "Karar vermeden önce senin görüşünü duymak isterim."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w034",
+      "word": "prefer",
+      "cefr": "A2",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "tercih etmek, yeğlemek",
+      "wordFamily": [
+        {
+          "word": "preference",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "tercih"
+        },
+        {
+          "word": "preferable",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "tercih edilir, daha iyi"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I prefer tea to coffee in the morning.",
+          "tr": "Sabahları çayı kahveye tercih ederim."
+        },
+        {
+          "en": "Do you prefer working alone or in a team?",
+          "tr": "Tek başına mı yoksa ekipte mi çalışmayı tercih edersin?"
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w035",
+      "word": "prepare",
+      "cefr": "A2",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "hazırlamak; hazırlanmak",
+      "wordFamily": [
+        {
+          "word": "preparation",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "hazırlık"
+        },
+        {
+          "word": "prepared",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "hazır, hazırlıklı"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I'm preparing for a job interview next week.",
+          "tr": "Gelecek haftaki bir iş görüşmesine hazırlanıyorum."
+        },
+        {
+          "en": "My mother prepared a big dinner for us.",
+          "tr": "Annem bizim için büyük bir akşam yemeği hazırladı."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w036",
+      "word": "protect",
+      "cefr": "B1",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "korumak",
+      "wordFamily": [
+        {
+          "word": "protection",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "koruma"
+        },
+        {
+          "word": "protective",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "koruyucu"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Wear sunglasses to protect your eyes.",
+          "tr": "Gözlerini korumak için güneş gözlüğü tak."
+        },
+        {
+          "en": "This app protects your data with a password.",
+          "tr": "Bu uygulama verilerini bir parolayla korur."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w037",
+      "word": "provide",
+      "cefr": "B1",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "sağlamak, temin etmek",
+      "wordFamily": [
+        {
+          "word": "provider",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "sağlayıcı"
+        },
+        {
+          "word": "provided",
+          "partOfSpeech": "conjunction",
+          "turkishMeaning": "şartıyla, -mek koşuluyla"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The hotel provides free Wi-Fi for all guests.",
+          "tr": "Otel tüm misafirlere ücretsiz Wi-Fi sağlıyor."
+        },
+        {
+          "en": "Can you provide more details about the job?",
+          "tr": "İş hakkında daha fazla ayrıntı verebilir misiniz?"
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w038",
+      "word": "reduce",
+      "cefr": "B1",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "azaltmak, düşürmek",
+      "wordFamily": [
+        {
+          "word": "reduction",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "azalma, indirim"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I want to reduce the time I spend on my phone.",
+          "tr": "Telefonda geçirdiğim zamanı azaltmak istiyorum."
+        },
+        {
+          "en": "The shop reduced its prices by twenty percent.",
+          "tr": "Mağaza fiyatlarını yüzde yirmi düşürdü."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w039",
+      "word": "realize",
+      "cefr": "B1",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "fark etmek, anlamak",
+      "wordFamily": [
+        {
+          "word": "realization",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "farkına varma"
+        },
+        {
+          "word": "real",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "gerçek"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I suddenly realized that I had left my wallet at home.",
+          "tr": "Cüzdanımı evde unuttuğumu birden fark ettim."
+        },
+        {
+          "en": "Do you realize how late it is?",
+          "tr": "Saatin ne kadar geç olduğunun farkında mısın?"
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w040",
+      "word": "receive",
+      "cefr": "A2",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "almak, teslim almak",
+      "wordFamily": [
+        {
+          "word": "receipt",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "fiş, makbuz"
+        },
+        {
+          "word": "receiver",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "alıcı"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Did you receive my email yesterday?",
+          "tr": "Dün e-postamı aldın mı?"
+        },
+        {
+          "en": "She received an award for her research.",
+          "tr": "Araştırması için bir ödül aldı."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w041",
+      "word": "recommend",
+      "cefr": "B1",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "tavsiye etmek, önermek",
+      "wordFamily": [
+        {
+          "word": "recommendation",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "tavsiye, öneri"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Can you recommend a good book for beginners?",
+          "tr": "Yeni başlayanlar için iyi bir kitap önerebilir misin?"
+        },
+        {
+          "en": "The doctor recommended more rest and water.",
+          "tr": "Doktor daha fazla dinlenme ve su tavsiye etti."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w042",
+      "word": "responsible",
+      "cefr": "B1",
+      "partOfSpeech": "adjective",
+      "turkishMeaning": "sorumlu",
+      "wordFamily": [
+        {
+          "word": "responsibility",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "sorumluluk"
+        },
+        {
+          "word": "irresponsible",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "sorumsuz"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Who is responsible for this project?",
+          "tr": "Bu projeden kim sorumlu?"
+        },
+        {
+          "en": "You are responsible for your own learning.",
+          "tr": "Kendi öğrenmenden sen sorumlusun."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w043",
+      "word": "solution",
+      "cefr": "A2",
+      "partOfSpeech": "noun",
+      "turkishMeaning": "çözüm",
+      "wordFamily": [
+        {
+          "word": "solve",
+          "partOfSpeech": "verb",
+          "turkishMeaning": "çözmek"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We need to find a solution to this problem quickly.",
+          "tr": "Bu soruna hızla bir çözüm bulmamız gerekiyor."
+        },
+        {
+          "en": "The best solution is often the simplest one.",
+          "tr": "En iyi çözüm çoğu zaman en basit olanıdır."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w044",
+      "word": "succeed",
+      "cefr": "B1",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "başarılı olmak, başarmak",
+      "wordFamily": [
+        {
+          "word": "success",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "başarı"
+        },
+        {
+          "word": "successful",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "başarılı"
+        },
+        {
+          "word": "successfully",
+          "partOfSpeech": "adverb",
+          "turkishMeaning": "başarıyla"
+        }
+      ],
+      "examples": [
+        {
+          "en": "If you keep trying, you will succeed.",
+          "tr": "Denemeye devam edersen başarılı olacaksın."
+        },
+        {
+          "en": "He succeeded in passing the exam on his first try.",
+          "tr": "Sınavı ilk denemesinde geçmeyi başardı."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w045",
+      "word": "suggest",
+      "cefr": "A2",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "önermek, teklif etmek",
+      "wordFamily": [
+        {
+          "word": "suggestion",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "öneri"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I suggest that we leave early to avoid traffic.",
+          "tr": "Trafiğe takılmamak için erken çıkmamızı öneriyorum."
+        },
+        {
+          "en": "She suggested a nice café near the station.",
+          "tr": "İstasyonun yakınında güzel bir kafe önerdi."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w046",
+      "word": "support",
+      "cefr": "A2",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "desteklemek; desteklemek (taraftar olmak)",
+      "wordFamily": [
+        {
+          "word": "support",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "destek"
+        },
+        {
+          "word": "supporter",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "taraftar, destekçi"
+        },
+        {
+          "word": "supportive",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "destekleyici"
+        }
+      ],
+      "examples": [
+        {
+          "en": "My family always supports my decisions.",
+          "tr": "Ailem kararlarımı her zaman destekler."
+        },
+        {
+          "en": "Which football team do you support?",
+          "tr": "Hangi futbol takımını tutuyorsun?"
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w047",
+      "word": "surprise",
+      "cefr": "A2",
+      "partOfSpeech": "noun",
+      "turkishMeaning": "sürpriz, şaşkınlık",
+      "wordFamily": [
+        {
+          "word": "surprise",
+          "partOfSpeech": "verb",
+          "turkishMeaning": "şaşırtmak"
+        },
+        {
+          "word": "surprised",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "şaşırmış"
+        },
+        {
+          "word": "surprising",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "şaşırtıcı"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We are planning a surprise party for her birthday.",
+          "tr": "Doğum günü için ona sürpriz bir parti planlıyoruz."
+        },
+        {
+          "en": "I was surprised to see him at the airport.",
+          "tr": "Onu havalimanında görünce şaşırdım."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w048",
+      "word": "patient",
+      "cefr": "B1",
+      "partOfSpeech": "adjective",
+      "turkishMeaning": "sabırlı",
+      "wordFamily": [
+        {
+          "word": "patience",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "sabır"
+        },
+        {
+          "word": "impatient",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "sabırsız"
+        },
+        {
+          "word": "patient",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "hasta"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Be patient, the results will come soon.",
+          "tr": "Sabırlı ol, sonuçlar yakında gelecek."
+        },
+        {
+          "en": "My teacher was very patient with me.",
+          "tr": "Öğretmenim bana karşı çok sabırlıydı."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w049",
+      "word": "worry",
+      "cefr": "A2",
+      "partOfSpeech": "verb",
+      "turkishMeaning": "endişelenmek, kaygılanmak",
+      "wordFamily": [
+        {
+          "word": "worry",
+          "partOfSpeech": "noun",
+          "turkishMeaning": "endişe, kaygı"
+        },
+        {
+          "word": "worried",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "endişeli"
+        },
+        {
+          "word": "worrying",
+          "partOfSpeech": "adjective",
+          "turkishMeaning": "endişe verici"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Don't worry, we still have enough time.",
+          "tr": "Endişelenme, hâlâ yeterince zamanımız var."
+        },
+        {
+          "en": "My mother worries when I come home late.",
+          "tr": "Eve geç geldiğimde annem endişelenir."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    },
+    {
+      "id": "w050",
+      "word": "behavior",
+      "cefr": "B1",
+      "partOfSpeech": "noun",
+      "turkishMeaning": "davranış (İngiliz yazımı: behaviour)",
+      "wordFamily": [
+        {
+          "word": "behave",
+          "partOfSpeech": "verb",
+          "turkishMeaning": "davranmak, terbiyeli davranmak"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I don't understand his behavior at the meeting.",
+          "tr": "Toplantıdaki davranışını anlamıyorum."
+        },
+        {
+          "en": "Good sleep can change your behavior and mood.",
+          "tr": "İyi uyku davranışını ve ruh halini değiştirebilir."
+        }
+      ],
+      "status": "new",
+      "srs": {
+        "interval": 0,
+        "easeFactor": 2.5,
+        "repetitions": 0,
+        "nextReviewDate": null
+      }
+    }
+  ]
+}
